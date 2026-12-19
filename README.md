@@ -18,6 +18,17 @@ Sistema de agenda y control logístico para la asignación de equipos pesados (e
 - Proyectos/obras agregables desde el panel de administrador, sin tocar código.
 - Logo y favicon personalizables desde el panel de administrador.
 
+## Inventario de equipos
+
+Equipos pesados actuales, agrupados por proyecto (se gestionan desde el panel de administrador, sin tocar código):
+
+- **VISTA CANA:** GDA-CA-27 Camión, GDA-CA-28 Camión (Luis Polanco) _(fuera de servicio)_, GDA-PE-518 Minicargador
+- **UNIVERSE B:** GDA-CA-26 Camión (Ramón Garcia), GDA-PE-519 Retro Pala, GDA-PE-54 Retro Pala _(fuera de servicio)_, GDA-PE-55 Minicargador, GDA-PE-58 Telehandler
+- **PLAYA SERENA:** GDA-CA-21 Camión, GDA-CA-22 Camión, GDA-PE-515 Minicargador, GDA-PE-523 Telehandler, GDA-PE-53 Telehandler, GDA-PE-56 Retro Pala _(fuera de servicio)_
+- **Disponible para cualquier proyecto:** GDA-PE-516 Rodillo
+
+Los proyectos de garantía (W-MARRIOTT, ZEMI EN MICHES, CANA ROCK II) no tienen equipos propios asignados; ven el inventario completo de todos los proyectos.
+
 ## Stack técnico
 
 - **Frontend:** aplicación de una sola página (`index.html`), HTML/CSS/JS puro sin build step.
